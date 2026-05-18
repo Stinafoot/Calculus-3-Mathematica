@@ -8,7 +8,7 @@ A 12-question computational mathematics project completed in Wolfram Mathematica
 
 Each question pairs a mathematical concept from Calculus III with a Mathematica implementation: symbolic differentiation, integration, parametric plotting, 3D surface rendering, and vector operations. Results are verified by comparing symbolic outputs against known answers.
 
-**Co-authors:** Christina Barefoot (ceb1003) & Lillian Butts (lmb934)
+**Co-authors:** Christina Barefoot & Lillian Butts 
 **Course:** MA 2733-03 - Calculus III
 
 ---
